@@ -2,7 +2,8 @@
 ## Title: SkillsBars
 ## Notes: Draggable bars showing your weapon skills, Defense and any other skill you pick.
 ## Author: EclipsedPal
-## Version: 1.4.1
+## Version: 1.4.2
+## IconTexture: Interface\AddOns\SkillsBars\Icon.tga
 ## X-Curse-Project-ID: 1823305
 ## SavedVariables: SkillsBarsDB
 ## SavedVariablesPerCharacter: SkillsBarsCharDB

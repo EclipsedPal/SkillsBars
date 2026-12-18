@@ -899,7 +899,7 @@ function CreateMinimapButton()
     local icon = b:CreateTexture(nil, "ARTWORK")
     icon:SetSize(17, 17)
     icon:SetPoint("TOPLEFT", 7, -6)
-    icon:SetTexture("Interface\\Icons\\INV_Sword_04")
+    icon:SetTexture("Interface\\AddOns\\SkillsBars\\Icon.tga")
 
     local border = b:CreateTexture(nil, "OVERLAY")
     border:SetSize(53, 53)
